@@ -1,0 +1,111 @@
+{
+    "name": "Overlord Deband S9",
+    "author": "crysisjim",
+    "license": "CC0-1.0",
+    "tags": [
+        "anime",
+        "restoration",
+        "debanding",
+        "dedither",
+        "anti-aliasing",
+        "compression-removal",
+        "video-frame"
+    ],
+    "description": "Purpose: Debanding and restoration of modern anime Blu-rays\n\nMade for the Overlord Blu-rays, for modern anime with banding, dither and posterization in dark scenes and gradients. It cleans flat areas and firms up soft lines while keeping painted backgrounds natural.\nFine-tuned with 16-bit smoothed GT and LRs made with a simulated Blu-ray chain (soft master, 8-bit YUV 4:2:0, H.264 clip).\n\n**Training:** L1 15k > degradations 40k > GAN 15k > 16-bit GT 5k > dark texture 5k > Blu-ray chain 4k > softness 6k. Final = 30 % stage 6 + 70 % stage 7.\n\n**Usage:** Keep the output in 10-bit or more, or the banding comes back. A light grain helps. For video, a light vs_temporalfix reduces line shimmer.\n\n**Caveats:** Lines can look slightly thicker and darker: a light aWarpSharp (depth 8) compensates. Very faint textures can be softened. Very wide steps are reduced, not always removed.\n\nArchitecture: [WSR Compact](https://github.com/Rift73/WSR) by Rift73. Tested in [Universal SR Studio](https://github.com/Crysisjim/Universal-SR-Studio), VapourKit and chaiNNer (ONNX files).",
+    "date": "2026-12-16",
+    "architecture": "wsr",
+    "size": [
+        "32nf"
+    ],
+    "scale": 2,
+    "inputChannels": 3,
+    "outputChannels": 3,
+    "resources": [
+        {
+            "platform": "pytorch",
+            "type": "safetensors",
+            "size": 15251884,
+            "sha256": "b1d7738ed5a88f636967ff03f111944de2faeac0bb4ac23aeb98281fbe7a1f81",
+            "urls": [
+                "https://github.com/Crysisjim/Upscale-Models/releases/download/2x_Overlord_Deband_S9_WSR_compact/2x_Overlord_Deband_S9_WSR_compact.safetensors"
+            ]
+        },
+        {
+            "platform": "pytorch",
+            "type": "pth",
+            "size": 15314785,
+            "sha256": "f3dee0eb7d2204d0d9025d46df5607c86304783d9cde9928f82b284f7ac612db",
+            "urls": [
+                "https://github.com/Crysisjim/Upscale-Models/releases/download/2x_Overlord_Deband_S9_WSR_compact/2x_Overlord_Deband_S9_WSR_compact.pth"
+            ]
+        },
+        {
+            "platform": "onnx",
+            "type": "onnx",
+            "size": 3005113,
+            "sha256": "98f6dc20d288ec8d63c0c1747ca33f755e2964c17fe2d1e055e5c26af62a224d",
+            "urls": [
+                "https://github.com/Crysisjim/Upscale-Models/releases/download/2x_Overlord_Deband_S9_WSR_compact/2x_Overlord_Deband_S9_WSR_compact_fp32.onnx"
+            ]
+        },
+        {
+            "platform": "onnx",
+            "type": "onnx",
+            "size": 1552718,
+            "sha256": "ec6ce5335c5ac6195b7084bf51fc0548f61e19b70c74fcf39752cb0ff79612a1",
+            "urls": [
+                "https://github.com/Crysisjim/Upscale-Models/releases/download/2x_Overlord_Deband_S9_WSR_compact/2x_Overlord_Deband_S9_WSR_compact_fp16.onnx"
+            ]
+        }
+    ],
+    "trainingIterations": 90000,
+    "trainingBatchSize": 24,
+    "trainingHRSize": 256,
+    "trainingOTF": false,
+    "dataset": "Private anime Blu-ray dataset",
+    "datasetSize": 72084,
+    "images": [
+        {
+            "type": "paired",
+            "caption": "Overlord",
+            "LR": "https://raw.githubusercontent.com/Crysisjim/Upscale-Models/main/2x_Overlord_Deband_S9_WSR_compact/pairs/01_source.jpg",
+            "SR": "https://raw.githubusercontent.com/Crysisjim/Upscale-Models/main/2x_Overlord_Deband_S9_WSR_compact/pairs/01_model.jpg"
+        },
+        {
+            "type": "paired",
+            "caption": "Overlord",
+            "LR": "https://raw.githubusercontent.com/Crysisjim/Upscale-Models/main/2x_Overlord_Deband_S9_WSR_compact/pairs/02_source.jpg",
+            "SR": "https://raw.githubusercontent.com/Crysisjim/Upscale-Models/main/2x_Overlord_Deband_S9_WSR_compact/pairs/02_model.jpg"
+        },
+        {
+            "type": "paired",
+            "caption": "Overlord",
+            "LR": "https://raw.githubusercontent.com/Crysisjim/Upscale-Models/main/2x_Overlord_Deband_S9_WSR_compact/pairs/04_source.jpg",
+            "SR": "https://raw.githubusercontent.com/Crysisjim/Upscale-Models/main/2x_Overlord_Deband_S9_WSR_compact/pairs/04_model.jpg"
+        },
+        {
+            "type": "paired",
+            "caption": "Overlord",
+            "LR": "https://raw.githubusercontent.com/Crysisjim/Upscale-Models/main/2x_Overlord_Deband_S9_WSR_compact/pairs/05_source.jpg",
+            "SR": "https://raw.githubusercontent.com/Crysisjim/Upscale-Models/main/2x_Overlord_Deband_S9_WSR_compact/pairs/05_model.jpg"
+        },
+        {
+            "type": "paired",
+            "caption": "Overlord",
+            "LR": "https://raw.githubusercontent.com/Crysisjim/Upscale-Models/main/2x_Overlord_Deband_S9_WSR_compact/pairs/06_source.jpg",
+            "SR": "https://raw.githubusercontent.com/Crysisjim/Upscale-Models/main/2x_Overlord_Deband_S9_WSR_compact/pairs/06_model.jpg"
+        },
+        {
+            "type": "paired",
+            "caption": "Black Lagoon",
+            "LR": "https://raw.githubusercontent.com/Crysisjim/Upscale-Models/main/2x_Overlord_Deband_S9_WSR_compact/pairs/07_source.jpg",
+            "SR": "https://raw.githubusercontent.com/Crysisjim/Upscale-Models/main/2x_Overlord_Deband_S9_WSR_compact/pairs/07_model.jpg"
+        },
+        {
+            "type": "paired",
+            "caption": "Tougen Anki",
+            "LR": "https://raw.githubusercontent.com/Crysisjim/Upscale-Models/main/2x_Overlord_Deband_S9_WSR_compact/pairs/09_source.jpg",
+            "SR": "https://raw.githubusercontent.com/Crysisjim/Upscale-Models/main/2x_Overlord_Deband_S9_WSR_compact/pairs/09_model.jpg"
+        }
+    ]
+}
