@@ -252,5 +252,13 @@
             "pytorch",
             "onnx"
         ]
+    },
+    "wavesmfa-dyvsr": {
+        "name": "WaveSMFA-DyVSR",
+        "input": "video",
+        "compatiblePlatforms": [
+            "onnx",
+            "pytorch"
+        ]
     }
 }
