@@ -253,6 +253,13 @@
             "onnx"
         ]
     },
+    "websr-unet": {
+        "name": "WebSR UNet",
+        "input": "image",
+        "compatiblePlatforms": [
+            "onnx"
+        ]
+    },
     "wsr": {
         "name": "WSR",
         "input": "image",
