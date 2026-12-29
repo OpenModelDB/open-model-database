@@ -37,8 +37,8 @@
     "images": [
         {
             "type": "paired",
-            "LR": "https://imgsli.com/i/1a0d1ffe-2f90-416d-8038-f0625b321c52.jpg",
-            "SR": "https://imgsli.com/i/6f74adb8-50dc-4faa-b114-4b0cceae8b05.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/1c/1c74cf1106a75110455f3ce3fb4483cb405de011e47e4664f38187015dad129b.jpg",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/64/649a7ca63c9dbca6797545576974f039af672b46079269dd19e7e2d3da7ed647.jpg"
         }
     ]
 }

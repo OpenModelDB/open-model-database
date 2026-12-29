@@ -34,32 +34,32 @@
         {
             "type": "paired",
             "caption": "A Bite to Remember",
-            "LR": "https://imgsli.com/i/db8243fa-875a-410e-a3cd-fafbb3af9cb1.jpg",
-            "SR": "https://imgsli.com/i/9b072610-df0d-4079-a647-a515cc25ec8f.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/98/987ab455547005fbaaf56933a5f20ba448ccba0ce799428c3cf8bfc5f018f473.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/96/96cd630c432cb466901eb45ce938ea46659aaef7fb052a9a5dca865b57e10dac.webp"
         },
         {
             "type": "paired",
             "caption": "Going, Going, Yawn Title Card",
-            "LR": "https://imgsli.com/i/d36cf8f0-7755-443e-b248-c06e2a7c9449.jpg",
-            "SR": "https://imgsli.com/i/d276a501-5e96-42c6-98f0-72664e97193e.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/7d/7d905040ec11965154ad5bc68b407235addc0c1dc2753ab446650ce7d37cc9af.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/4f/4f740359efc9eee3adaebd02d14f6ceeadf4bb5d16c2824f041379b2f33ebcd1.webp"
         },
         {
             "type": "paired",
             "caption": "Fear Factor Phony!",
-            "LR": "https://imgsli.com/i/2d6cacbe-91e9-4564-a197-9a86d9ed4c60.jpg",
-            "SR": "https://imgsli.com/i/cf9d83e5-6d27-417b-bdfd-4c577e286bb8.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/00/00086b93667f30147e3d261f2a9bc6c36a6a7a3e9de3dcc1098f168eba0f9a3d.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/8f/8fb5fa59d9d32183e979819ee79e040f0ea61c1548b30d115db9d20cd17f6642.webp"
         },
         {
             "type": "paired",
             "caption": "Once There Were Greenfields",
-            "LR": "https://imgsli.com/i/5a326f65-f23f-4eee-9538-94eba40d0c0b.jpg",
-            "SR": "https://imgsli.com/i/be3a0b9a-2b50-4ffd-b951-a90517bd67c1.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/27/27ae6b719b33ea95c93e77c282068561a0107028e01fff5100856adc4d2be96d.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/ad/adff1fb50678b31ca4ebd3a09cc79e8c963fa3cfb55b2c3412845d56bda36e86.webp"
         },
         {
             "type": "paired",
             "caption": "Cheers on Castaways Isle!",
-            "LR": "https://imgsli.com/i/ef6de563-3a65-450e-ade3-387bcba2212c.jpg",
-            "SR": "https://imgsli.com/i/368cd5de-fa07-4ae8-97fb-f73e31321b59.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/5b/5b52bc794d7c2ca6cb88fb7adb16bc2053b50a1d4eedf2d9e1702183953c6c69.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/a7/a714e462279895ef1e94c733e569585e67231601683977ed5d4161788fc18329.webp"
         }
     ]
 }

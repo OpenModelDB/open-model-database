@@ -38,8 +38,8 @@
         {
             "type": "paired",
             "caption": "Test case: Light noise and grain preservation",
-            "LR": "https://imgsli.com/i/f667ebba-4728-4514-bac6-ccb7e14c03b1.jpg",
-            "SR": "https://imgsli.com/i/3a42eb2f-f798-4916-b4b7-8eec3ae8d002.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/63/63f9682a1f0295fb0e934faf0b7868263540cd440c98184c8bfce7daf2c67a31.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/3c/3cd50d8166c35fd942028e74c6721e5d4f0febe9915581123b7f5088c1aa93a3.webp"
         }
     ]
 }

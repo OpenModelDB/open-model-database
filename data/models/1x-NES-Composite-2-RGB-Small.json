@@ -37,32 +37,32 @@
         {
             "type": "paired",
             "caption": "Mike Tyson's Punch Out",
-            "LR": "https://imgsli.com/i/0c4c242e-708b-4c47-b2a9-94f306a1e805.jpg",
-            "SR": "https://imgsli.com/i/bbe1d2b1-e24b-44d1-a765-da5c1dffbd87.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/93/9307a98b12d9e5ae3b97cf7826c0a96946261b8e1e5f18bc3e4d15f2380d6038.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/05/05aa0b9e2bb9715c93a139f35f924256a5877ef00c73da03659c846862dbb664.webp"
         },
         {
             "type": "paired",
             "caption": "Legacy of the Wizard (VHS)",
-            "LR": "https://imgsli.com/i/82831713-fa5d-43ac-8ec4-5f1aa28a715a.jpg",
-            "SR": "https://imgsli.com/i/a9351ae6-b095-46f7-b32f-a7f2d9dc941d.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/9e/9e63d7a08c1c51fd939d9e4bbfc493fc193b6fe98d2211bd6c4aa7da1461d1e8.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/af/aff6b9b71c97c4f511edee460841b2f3bac564a73bafb9cd063494e727ceeb64.webp"
         },
         {
             "type": "paired",
             "caption": "Defender of the Crown (RF)",
-            "LR": "https://imgsli.com/i/61c72f7a-efd5-48af-ad72-3114c654ecd9.jpg",
-            "SR": "https://imgsli.com/i/9f76ef1c-8660-43a6-b080-9d82ad9401ff.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/c9/c998b2dae408c6846542f2cc6776db15c86cc5c6b078ac57e1d732bd69447826.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/a6/a6a18f2a356587d10070297ffc7b7e530a0576df7ce073ee025ef6983b75312d.webp"
         },
         {
             "type": "paired",
             "caption": "Ninja Gaiden (Game Center CX)",
-            "LR": "https://imgsli.com/i/571c1b9a-a2be-4c10-a080-3b62667a5b94.jpg",
-            "SR": "https://imgsli.com/i/a2d46549-bea4-4683-9ed7-3543afe99a06.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/f2/f2db6f74aad7d7f53a3a4aa2c3a187a27ea77139ad612168ca2fb36d31b18e4f.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/03/036c22acfda3117de879ed6ed7f21053db90e1d7be52766a59514ea08c15e9d9.webp"
         },
         {
             "type": "paired",
             "caption": "Mega Man II (The Wizard)",
-            "LR": "https://imgsli.com/i/9c3f1b24-4ac4-4b93-8e3d-df04a926bad2.jpg",
-            "SR": "https://imgsli.com/i/cb1a0f83-3851-4a0f-85ed-3edcd9e1b426.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/23/23bc34675db7773af75a6b7a5650eaac78a44f48113a7db7d5e2c845d8b5767d.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/0b/0b19673e6303dc60796d2eb85a92fbd771af7378d59abc8a2e6ce5f90a2e440f.webp"
         }
     ]
 }

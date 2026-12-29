@@ -38,23 +38,23 @@
     "images": [
         {
             "type": "paired",
-            "LR": "https://imgsli.com/i/941eafbf-3700-4237-a920-945468e44d32.jpg",
-            "SR": "https://imgsli.com/i/afa44d1b-df34-4452-a9a3-b319d2d2d2b9.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/b7/b782d388e1b2f781c65af7377a5ce2459b48803224e52278420149d2f2257611.jpg",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/14/14afcb9e9ea348daaff8e80c15cbfc7f3627e891fc7bfec731dc0f965061fe9c.jpg"
         },
         {
             "type": "paired",
-            "LR": "https://imgsli.com/i/1ab17ff7-45c4-45df-9b01-a141960e4c0d.jpg",
-            "SR": "https://imgsli.com/i/5edf1bd5-3db7-455d-b53e-7379676e37e3.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/ee/ee9eb6665015b5d9655585e1e9f5f4d9ad8baa822b15f2e6a3c251de9d0c261b.jpg",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/f8/f83334a71894b3f76d65dbda1a493861c0518a9533938fb493d6ee75eb3c2f1b.jpg"
         },
         {
             "type": "paired",
-            "LR": "https://imgsli.com/i/5dbfe90f-c5c8-4eb1-991a-1aa330a7aba7.jpg",
-            "SR": "https://imgsli.com/i/d643388f-9ddc-4cd6-9330-4e46c839b20a.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/f7/f7d12a609361dac79f9dc76948675d7e9b3697e0e0a5b09e4afa54962b02df5e.jpg",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/09/093ba68f08771a72ffee9c65f2f426f47174c46d70bd885382c799fb3a9942bb.jpg"
         },
         {
             "type": "paired",
-            "LR": "https://imgsli.com/i/22938fff-332a-4486-a641-2db5bad646df.jpg",
-            "SR": "https://imgsli.com/i/cb72acbf-640c-4ee2-bba0-7a9ac3928bf9.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/ee/ee72e6cbb849a786dba13305dd87bd5d00af6fd1f8d4e70e9b5618eaa01ead19.jpg",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/d1/d1d9c1f3277aed0da686b61b06d0fb2d2f0a9dc9b57e8199966a0797ef1f386a.jpg"
         }
     ]
 }

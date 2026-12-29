@@ -36,32 +36,32 @@
         {
             "type": "paired",
             "caption": "Sonic 2 (Composite)",
-            "LR": "https://imgsli.com/i/cb5210fa-b962-4b66-b891-586a4dd73b3d.jpg",
-            "SR": "https://imgsli.com/i/cb9d6c04-012a-4e9a-86ba-7e9666cf6f66.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/28/28f607bad04cfb08c99ba7268655d85aebd9f9d2017e00a3c23c0ac923515f3b.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/b9/b9bd68138ca2e9d67814399b731b3de76065a84370e9a118bceebe1a5a816433.webp"
         },
         {
             "type": "paired",
             "caption": "T2: The Arcade Game (VHS)",
-            "LR": "https://imgsli.com/i/b7dd7f8a-161c-44e6-87e0-60f80c11c2cf.jpg",
-            "SR": "https://imgsli.com/i/c3d6ec1a-7a04-4033-95a0-a11959a5edd2.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/b6/b6851f6e631089ec58a49d1a942ec3d950c7d99dca0d2fde9d01ed8086d7c12e.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/ba/ba32945f52de1f525bb3e65034f810bc002b19ea511a42feef61e8ec40435541.webp"
         },
         {
             "type": "paired",
             "caption": "Tower Bridge (RF)",
-            "LR": "https://imgsli.com/i/9564a712-79b2-48c1-8043-18885d9e0640.jpg",
-            "SR": "https://imgsli.com/i/2ee8ddd3-ddf5-4d1b-a167-cb0d73091df4.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/5c/5cb328d6660eb6d669d35e69031432763c527c73acaa5f80e3ec3169876252aa.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/7f/7fc5d31c942c449512366cb6e2b1bd854ceccede255a2ca5f79b8e9ef8897e89.webp"
         },
         {
             "type": "paired",
             "caption": "Super Fantasy Zone (GameCenter CX)",
-            "LR": "https://imgsli.com/i/42aad9f2-0d65-485c-9e8d-7b07bb7a2583.jpg",
-            "SR": "https://imgsli.com/i/80922473-0dd3-405f-a5d7-a0db31d8940c.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/d1/d167ef67f52c29d9a9916b249acd14a59714e3e5528469405553fea34ba57265.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/f4/f4099197d5867376272d7e48c9fca866459030d844a8957816f331d92753e548.webp"
         },
         {
             "type": "paired",
             "caption": "Sonic 2 (Model 1 RGB)",
-            "LR": "https://imgsli.com/i/70a80c2b-41d3-48c5-a040-704f72833fae.jpg",
-            "SR": "https://imgsli.com/i/bcbb28ef-91e7-4d74-8b05-0acfef62338d.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/79/7940cb984eb5d0cf450b2ccd4a8b29644574fa96c5ad84272b47760fdc138b0c.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/a8/a8b26c6b6d491a8eeb86370aefc175ff2a417d326ffc51af75229a58844a600d.webp"
         }
     ]
 }

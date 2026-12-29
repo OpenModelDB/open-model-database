@@ -20,7 +20,7 @@ export function SiteNotice() {
             <div
                 className={joinClasses(
                     style.inner,
-                    'flex items-start gap-2.5 py-2.5 text-sm leading-snug text-warning-ink'
+                    'flex items-start justify-center gap-2.5 py-2.5 text-sm leading-snug text-warning-ink'
                 )}
             >
                 <MdWarningAmber
@@ -28,8 +28,8 @@ export function SiteNotice() {
                     className="mt-0.5 shrink-0 text-base"
                 />
                 <p className="m-0">
-                    Many preview images on this site are currently broken due to their original hosts being indefinitely
-                    offline. Work is underway to recover the affected images and rehost them somewhere reliable.
+                    Some preview images are still missing because their original hosts went offline. We&apos;ve restored
+                    many of them and are working on the rest.
                 </p>
             </div>
         </div>

@@ -38,8 +38,8 @@
         {
             "type": "paired",
             "caption": "Test case: Heavy chromatic (color) noise",
-            "LR": "https://imgsli.com/i/681b8d22-cc4b-41e9-8c4a-b8a829c04533.jpg",
-            "SR": "https://imgsli.com/i/1ed4a803-cdcb-4e46-87c1-e5776a568389.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/69/6915b376d9ad69678214b82aac75a156b126021da8a136b33238021c18019bc1.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/84/84c058a98dbf9cf2522b8c5fc3323623d18be345479aeab720966bebd0f6faf8.webp"
         }
     ]
 }

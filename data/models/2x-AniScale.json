@@ -41,8 +41,8 @@
         {
             "type": "paired",
             "caption": "House",
-            "LR": "https://imgsli.com/i/0f974ab0-43b3-4150-9812-02f04c8dedc7.jpg",
-            "SR": "https://imgsli.com/i/133f3370-241e-4b1b-9aa1-4fccd7191f4e.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/10/10be18a4ffb517010d2557604b0aac79fb0f9bfb7e2d7a067c5532ea24a81381.jpg",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/e6/e69e4580e6c28d44560d981437de4131ba55c1015cb47b58863e6d46ee7ed3bf.jpg"
         },
         {
             "type": "paired",
@@ -53,26 +53,26 @@
         {
             "type": "paired",
             "caption": "Strawhat",
-            "LR": "https://imgsli.com/i/e9b51e51-5300-494d-a9b3-a9cae485eeb2.jpg",
-            "SR": "https://imgsli.com/i/977c44f1-29a0-420a-b42d-9b5917ae5c31.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/70/70ad38998f7af19bd201cba67ced0d3275457106716331b08ee7aa5f9f74aa53.jpg",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/ed/edecf4b0c60ef8e8859c54ad643839d6b49307dec1fda062a76d9fc970bbae27.jpg"
         },
         {
             "type": "paired",
             "caption": "Dotcrawl",
-            "LR": "https://imgsli.com/i/39f8705c-de3e-4446-a42c-cbbebe74d5c2.jpg",
-            "SR": "https://imgsli.com/i/0ea78a0b-a4be-46f2-9693-2efbad7f85b1.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/72/72c6f5f04fefac0fd7098e5bb8ad486ae44643c715989ced1ffbe23ec064a7c9.jpg",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/52/525567ddcd9a883c2a72793d141921e02206a5d34f94e87ae4a5f822dcb5ad9e.jpg"
         },
         {
             "type": "paired",
             "caption": "Roofs",
-            "LR": "https://imgsli.com/i/991defcc-59dc-43e8-aefb-867c9acbe782.jpg",
-            "SR": "https://imgsli.com/i/b1d4daf8-ac83-4eb7-af6e-9c08db1a1146.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/73/73316508046e23bf753193939ebd0410c7ba6af6fbe0ab0a24d9e691fbd8d92c.jpg",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/38/382bfd98a768dcd934694d439abf26ec9d08bf3f74b55bbf3ff3b0307044ea6f.jpg"
         },
         {
             "type": "paired",
             "caption": "Haloooo",
-            "LR": "https://imgsli.com/i/fb1e808b-c0ab-4d55-bfa8-069abb965f9b.jpg",
-            "SR": "https://imgsli.com/i/e1e0c900-715b-439f-ab0b-ac72809cef47.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/c1/c1727e246d8fbf50db9d703911111398a238b385e3102e997a3fc77c803d318a.jpg",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/a1/a1b830e1620f1e1d7cee5435007c04e27fb63ba361723ed032f6a50ce8d18a0d.jpg"
         }
     ]
 }

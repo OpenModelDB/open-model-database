@@ -38,8 +38,8 @@
         {
             "type": "paired",
             "caption": "Test case: Heavy degradation and noise",
-            "LR": "https://imgsli.com/i/0f4817f0-69c6-444b-8718-2b39439ef938.jpg",
-            "SR": "https://imgsli.com/i/339dd3c2-40b5-4da6-9402-6c7688fe0f04.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/b8/b85d7f2fbb2e00f375be1ba4b118a432e79a5e7e698683af3403532669d2a677.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/52/529ab8a6ade3ceef8f4d8db72569dad7057320a966eadfc05cc939dec8f50d62.webp"
         }
     ]
 }

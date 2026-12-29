@@ -52,8 +52,8 @@
         {
             "type": "paired",
             "caption": "Pooh 1",
-            "LR": "https://imgsli.com//i/1dac194e-499f-448c-aa2d-e676607c23f6.jpg",
-            "SR": "https://imgsli.com//i/3a51dfb5-e821-41fd-bfa6-89bbacd8544a.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/7e/7e64eadc7e7794bb9e8b90dc5b5a1776f6c7a3ccc47f110885c61e44272c31d1.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/86/863d5a71ae80a34731e2c2de77c5f5bd320c27b9f64832bc8bbee802111ec296.webp"
         }
     ]
 }

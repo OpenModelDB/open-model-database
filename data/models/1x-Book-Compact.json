@@ -29,13 +29,13 @@
     "images": [
         {
             "type": "paired",
-            "LR": "https://imgsli.com/i/bd86a96f-d27e-4d43-9bf5-29f60d3e92ef.jpg",
-            "SR": "https://imgsli.com/i/20ed68f8-84c2-4fb0-a171-aa302ba17076.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/17/17d42aed6efd69d96c44fb771065236cbc0cb3f24e0a4fcf3bcfbb31a48ed013.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/d1/d1c38489f91cb1054f58cd0782a5534152d72562a11c14e7f0187f483e01ad1e.webp"
         },
         {
             "type": "paired",
-            "LR": "https://imgsli.com/i/bba8979b-c44e-4fbe-9546-e53b607fa52f.jpg",
-            "SR": "https://imgsli.com/i/69d1c126-7c8e-4bfe-8a9f-2b5849247d4d.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/be/bee32a0e1ce117f72dfe8fb70947dd77195c61d3a61137c73ad7d5685bb7ee1f.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/93/93a20c718cc7480657c341a7316cf685cce6603820e9741044c2739bbedc7243.webp"
         }
     ],
     "dataset": "My own collection.",

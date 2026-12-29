@@ -38,8 +38,8 @@
         {
             "type": "paired",
             "caption": "Test case: Removing horizontal film lines",
-            "LR": "https://imgsli.com/i/d9cdfc24-21c7-4889-926c-c037d453d581.jpg",
-            "SR": "https://imgsli.com/i/a4f15a21-6196-4e4b-ab88-53b1665b0db4.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/1f/1f08014cb8cdc8c4a821854e92db0b50bca6ed441d33b4b738d3f0c2207cad46.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/89/89b64565908bd4975f8722a893367544cd0b514f73c2912a6968b4aa54a83369.webp"
         }
     ]
 }
