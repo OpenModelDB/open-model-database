@@ -34,14 +34,14 @@
         {
             "type": "paired",
             "caption": "A Bite to Remember",
-            "LR": "https://imgsli.com/i/9ae50058-ac4a-415a-a243-8f924015fd46.jpg",
-            "SR": "https://imgsli.com/i/7208b898-7087-4b3f-b7e5-e0de26b7bee3.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/98/987ab455547005fbaaf56933a5f20ba448ccba0ce799428c3cf8bfc5f018f473.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/e1/e1c2bda3b06bd8a6bbd00a3dce21e57836908d3ebae11fc246e98342f6707b46.webp"
         },
         {
             "type": "paired",
             "caption": "Going, Going, Yawn Title Card",
-            "LR": "https://imgsli.com/i/64ed6a26-8fb9-4849-996d-2d240b3eda97.jpg",
-            "SR": "https://imgsli.com/i/149ea0dc-4a0d-4054-b303-029a637b84de.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/7d/7d905040ec11965154ad5bc68b407235addc0c1dc2753ab446650ce7d37cc9af.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/80/80beed8466cb2617f556cccae7ce347d1d29b4441a3d0ad51051352893eb14e3.webp"
         },
         {
             "type": "paired",
@@ -52,14 +52,14 @@
         {
             "type": "paired",
             "caption": "Once There Were Greenfields",
-            "LR": "https://imgsli.com/i/91270773-c8e9-4ea3-a679-ce1acde79b60.jpg",
-            "SR": "https://imgsli.com/i/f336ac86-33a2-4ba1-b4d4-d676e637ee12.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/27/27ae6b719b33ea95c93e77c282068561a0107028e01fff5100856adc4d2be96d.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/c6/c61ef4cea1eff958bb7fd1e06c59e562d7eba099e1e329c9a7095077314a9e89.webp"
         },
         {
             "type": "paired",
             "caption": "Cheers on Castaways Isle!",
-            "LR": "https://imgsli.com/i/f71c330d-8a10-4285-ada6-d9bcad0429c7.jpg",
-            "SR": "https://imgsli.com/i/768b6012-dc7c-42cd-a369-b25c1ba736e0.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/5b/5b52bc794d7c2ca6cb88fb7adb16bc2053b50a1d4eedf2d9e1702183953c6c69.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/cc/cca42970b9a414b458ad0a7e8cc65f7fc7e77e0356882ae99362f571a460c6f3.webp"
         }
     ]
 }

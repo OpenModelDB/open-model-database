@@ -36,20 +36,20 @@
         {
             "type": "paired",
             "caption": "Chip an' Dale 1",
-            "LR": "https://imgsli.com/i/f40c891e-78e1-415a-a314-d283fe0a852a.jpg",
-            "SR": "https://imgsli.com/i/f28e7683-7460-4b72-b57d-4bfa4f3bab43.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/60/60761b783d2f4a1210bb9a7691bbe12017155da380f9255a491859ae9ba90808.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/d5/d5e3f515f74cd41313ee714e4f4b58b2abee631f22658d109e8d6e5bbb99fa1a.webp"
         },
         {
             "type": "paired",
             "caption": "The Inspector 1",
-            "LR": "https://imgsli.com/i/6d4ee331-06ad-4a56-9b40-7e68f2db5eb7.jpg",
-            "SR": "https://imgsli.com/i/fa7686f8-2211-4fe5-b215-626e167c3775.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/4e/4e3447302a33200a9c27178a9c53b097abf0494d9dea73091e829811bcb08cc0.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/78/78685b2c1ba983e7c18c597233fa5e617a04447cac35923b93b72939617faa10.webp"
         },
         {
             "type": "paired",
             "caption": "Chip an' Dale 2",
-            "LR": "https://imgsli.com/i/b0d0c639-2b12-44e5-9b16-cad841a36855.jpg",
-            "SR": "https://imgsli.com/i/78a40991-6cc2-495d-a1fa-ab78648a5080.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/8d/8d0d34fa935851e0c3b654989a6bda642693fe45e98618d16aca3a766ff4f788.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/41/4155e487948432d78e06d950e4290bcbb6c6ec459551a22bcb9362ccf6d1b2e9.webp"
         }
     ],
     "Datasize": 2200,

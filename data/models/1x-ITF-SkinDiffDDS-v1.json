@@ -49,13 +49,13 @@
         },
         {
             "type": "paired",
-            "LR": "https://imgsli.com/i/c78937cd-dccd-4de2-8627-4666e9c9b12f.jpg",
-            "SR": "https://imgsli.com/i/72771a70-e179-4dd3-89a9-6aff7ce915d0.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/d4/d4ad57f627ec67992e033bd667c663927184e3075d7c634ebb007cd3b300c80c.jpg",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/f6/f6bdd4fa83cb47ac894fe55b7ff756c79a00cb5e00656793489099a8e21c8dd2.jpg"
         },
         {
             "type": "paired",
-            "LR": "https://imgsli.com/i/4ac876c6-4c74-470e-884c-486e73d12cfe.jpg",
-            "SR": "https://imgsli.com/i/8a767967-d37c-486f-9127-42fafad1c54f.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/d8/d8d720bf65be92abbdcfbf4278c80d1322051e03826926534a535a462b1835ba.jpg",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/97/973e55080719491daa6f69f33219b604c5c4a61c4b5580c554af39efb0580e5e.jpg"
         }
     ]
 }

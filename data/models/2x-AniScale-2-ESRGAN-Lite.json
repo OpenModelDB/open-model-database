@@ -37,50 +37,50 @@
     "images": [
         {
             "type": "paired",
-            "LR": "https://imgsli.com/i/ec1cb60c-f565-459d-af05-6cc5b1403506.jpg",
-            "SR": "https://imgsli.com/i/113dfd01-b267-4dc1-a74c-a22069c08222.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/d2/d22c66783974e7ee19dcc82289191de0f8033a7d81902df2a7f852c4fb8fe68e.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/36/36c339c9a14795b6ecc564ba9d2d11694f524ce95e73368ba4d7e7ab4f1a7857.webp"
         },
         {
             "type": "paired",
-            "LR": "https://imgsli.com/i/829ee286-353f-4f5a-8a97-18e07b8ba497.jpg",
-            "SR": "https://imgsli.com/i/30a0011e-1735-4da8-9af8-522886b02b9c.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/0f/0f5dbb97eec399897605aef23b05cfccf57941b6f2af0b72d4cc3b8eff0f0535.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/6d/6d391162a4dea2a684874f4726efe616e922b7406d4659b68702b70f2195d01f.webp"
         },
         {
             "type": "paired",
-            "LR": "https://imgsli.com/i/6924d14b-c7ce-482b-bf67-5be8dec994fd.jpg",
-            "SR": "https://imgsli.com/i/44943edf-7ff5-4379-9c0d-ec89fd47e856.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/f3/f38ea157766e9cbe8fe601cae7f413dbba36b068c6c58b7fc5072ef416f23951.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/7d/7d7829d1e140ea9b3baf17b28ff03962f23889128e058a7e16b92e1e44068f9b.webp"
         },
         {
             "type": "paired",
-            "LR": "https://imgsli.com/i/46668f08-392e-4e4e-a735-ddb29a1e646c.jpg",
-            "SR": "https://imgsli.com/i/d6e1b919-a741-42fc-8f8a-73ea2598e1f2.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/b2/b2f2fce93a3c3ff2645dc9768149dc5b8f3e755c3bacff1c277fad6c91876a61.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/bd/bdd5776c498aa9540f132bf63f1b4cb0352862804140c485454f22edd367617c.webp"
         },
         {
             "type": "paired",
-            "LR": "https://imgsli.com/i/96f4a751-fde8-47bd-9cbf-3e09c5b78ebe.jpg",
-            "SR": "https://imgsli.com/i/a1f84964-2a33-453f-95d5-143c6ed5e131.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/9b/9ba6a67a59c245aee560bf82e9bd33a2ad8671fffc38bbb051c48fb64f9d211c.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/92/9293effb7f7a8b7825837968b127df408545f809bc206d87d289c756eace5866.webp"
         },
         {
             "type": "paired",
-            "LR": "https://imgsli.com/i/9768bf0d-ad19-4f59-89b8-6a43740b3628.jpg",
-            "SR": "https://imgsli.com/i/682d04c2-c6db-439f-b881-4964e7ec8d65.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/62/62f76e807f5179ec52ec65b78262e43292c15262d34d61cdb6c66509d0610595.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/ca/cab7909bbd8bea9932e6903797ac2ba193cbbd96f957cd302349f7ae60968fca.webp"
         },
         {
             "type": "paired",
             "caption": "Bokeh_1",
-            "LR": "https://imgsli.com/i/84aed542-9ce8-42be-8e83-03d547b24b64.jpg",
-            "SR": "https://imgsli.com/i/2f4187b2-b325-4817-9f6e-b1ab2332d94f.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/f8/f8f8daee3aa48bf7d4b4f1327b45704499f8668b90526e5287ff234f0141aa2f.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/f2/f24e51f4c8e1bd6f2cb26232eba5d455e09eea7829a308d66297b8f4f114bdb2.webp"
         },
         {
             "type": "paired",
             "caption": "Blur and Shadow",
-            "LR": "https://imgsli.com/i/9e759309-b23b-490d-9ed2-4aabd6c94629.jpg",
-            "SR": "https://imgsli.com/i/24ffb53e-bb83-4104-8fe2-0d69755d7837.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/45/452133915d6e06743eac00cbc34eba3b461b6830d38734259a08d6b21c831107.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/4e/4e2843d6437786eb0501b89dcc8917621d4d4a4b456fb46910be3f4fba1a05b4.webp"
         },
         {
             "type": "paired",
-            "LR": "https://imgsli.com/i/706c03df-a50a-41c4-9c74-988dee54d222.jpg",
-            "SR": "https://imgsli.com/i/1506f521-15a7-4d4a-aad9-11ef2ef221f4.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/32/329f8ada704deb18c8edd76a1bd60c79a57fc9fbca1a3aaf8fb8a2d93280afc4.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/15/157dbca5681d38cf6e1381dd915d5bcfd8de5f404a60fd1c65ba23db63c223ed.webp"
         }
     ]
 }

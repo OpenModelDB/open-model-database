@@ -36,26 +36,26 @@
         {
             "type": "paired",
             "caption": "Tom and Jerry",
-            "LR": "https://imgsli.com/i/28cd9a25-829c-4286-9241-9f6953a22ace.jpg",
-            "SR": "https://imgsli.com/i/a11ca8c2-c237-4311-97aa-1550818435ef.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/33/33fb5faf32147064bc3c96b428cb85d2a90a51126c1cd894b8d353f834bb3be3.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/43/430e0e04a6237c2fa219d618fe5efec544a3f2409f091ef8557a293959bf937a.webp"
         },
         {
             "type": "paired",
             "caption": "Bugs Bunny",
-            "LR": "https://imgsli.com/i/aac5b2d1-0463-4222-87b6-59feb589630c.jpg",
-            "SR": "https://imgsli.com/i/b4d78a9f-be84-44b7-b489-e5cb64f212ac.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/a3/a316954f097e96b29c0e9052049da033659d42f6dc81e390a3d89903e64d59d8.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/df/dfe75fe32656d5e988bf6da0623e7a218d7a89f27de40002f29143f366387221.webp"
         },
         {
             "type": "paired",
             "caption": "Walky Talky",
-            "LR": "https://imgsli.com/i/32a4eac0-93dc-47db-bda0-2f3d5346ba79.jpg",
-            "SR": "https://imgsli.com/i/30ed6040-b9df-4078-9cd5-324b93bb7217.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/68/68445e9b6bc9adff996d43fb4b5b15fdedbd82b312f0b1ea0802e2dcc6ddd4c0.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/74/7462f87fa8df5569b1a4bf8963d2e4b6db7f8892a1ea52aec6d2a92b63d59194.webp"
         },
         {
             "type": "paired",
             "caption": "Tex Avery",
-            "LR": "https://imgsli.com/i/3f5022d2-8461-42f2-974a-127640e21cee.jpg",
-            "SR": "https://imgsli.com/i/89028ac1-2bd4-4e09-9402-9d5184bdc483.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/fd/fdb3a6645e1c9c5d1fd75f96c988fa4b4bbd5a3457c2a931f0433b4edf8e15fd.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/10/108f62e89ff932353ac2e30f56ec9215761449a8d8a677eb1a0a37ce8e245fe8.webp"
         }
     ],
     "Datasize": 1100,

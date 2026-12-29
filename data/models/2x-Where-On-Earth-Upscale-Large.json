@@ -35,8 +35,8 @@
         {
             "type": "paired",
             "caption": "Carmen (The Tigress)",
-            "LR": "https://imgsli.com/i/715fa4e9-30dc-4c53-ac44-4761b0161c2b.jpg",
-            "SR": "https://imgsli.com/i/3bc67083-fde9-4338-8e19-c64e63959803.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/d4/d4a403e29ac656cd4826e729caa9f02ec83ab10a29b33bb6f2bd655d746f22c6.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/ce/ce912cb95a4596abde2609297d344b22a75b5a195c4c9bb47b196e6658eeb8e8.webp"
         },
         {
             "type": "paired",
@@ -47,14 +47,14 @@
         {
             "type": "paired",
             "caption": "Opening Sequence",
-            "LR": "https://imgsli.com/i/e223a7ed-f619-42ce-8fef-538e2727568a.jpg",
-            "SR": "https://imgsli.com/i/5c45d2da-ce6b-423a-8606-adbddffe4315.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/3f/3fbbbb6d2ddb1711709bb3c3473445705f5bba34fd0da9840487430303fce61e.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/2e/2e5edff70a75142ba1d83a65a812195f6f62a1b848d9e7ff6cb288828acbe8a3.webp"
         },
         {
             "type": "paired",
             "caption": "Hot Ice",
-            "LR": "https://imgsli.com/i/5f995388-8457-4180-b9ad-03d1b60b7321.jpg",
-            "SR": "https://imgsli.com/i/086c1a25-cbf2-44bb-a5df-65a4dc4d3906.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/0d/0dbdc7aa81f3f45a775a5aac13ef388226329a19b80f44a2b07505a027cfc962.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/cb/cb80bc91e483ca0cd440444648f5ff19faa477f9f2c93c00c9556ef0c4b97bf8.webp"
         }
     ]
 }

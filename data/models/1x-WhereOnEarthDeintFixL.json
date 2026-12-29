@@ -35,26 +35,26 @@
         {
             "type": "paired",
             "caption": "Carmen",
-            "LR": "https://imgsli.com/i/0e4dd7ab-542f-47a9-86d1-12475ba34713.jpg",
-            "SR": "\thttps://imgsli.com/i/a2fba69c-2ace-46cc-9669-1f69dcea3f23.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/fb/fb48ecf82de169ae12a1e0b277c42b444f7ef936dec932d95db9a0f71adcc673.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/a1/a12873fd9fd335f6f08a6a4e4a6693c621c2cdb1ab4a8b0a476808acbec02cee.webp"
         },
         {
             "type": "paired",
             "caption": "All for One",
-            "LR": "https://imgsli.com/i/efe1a373-2619-4dce-853a-6eb6526c93bb.jpg",
-            "SR": "https://imgsli.com/i/5539a03e-3b53-42db-bac6-578925c250d4.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/c0/c00e0bc8f4d0067f971782199488d2ba65a8fd0c91b005dd579adf7142c267fe.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/4b/4b925db0fa098c8feec8dd6e9fae9d32004f95f478b309309b0b58c97c1c31c4.webp"
         },
         {
             "type": "paired",
             "caption": "All for One-Title Card",
-            "LR": "https://imgsli.com/i/dbe28e5f-1785-42b6-b337-acf9f3f12602.jpg",
-            "SR": "https://imgsli.com/i/7796c3dd-3fbf-4d9e-8d3e-bb8e6fbef649.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/36/3676b175e5bf4046e70eb60a809659d5d9f1c2da54bead3493b26ea57c404cd3.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/15/1555531991a01dbb9743bee24b011a5ae06219bc1cb2941e822387c9038cd890.webp"
         },
         {
             "type": "paired",
             "caption": "Curses, Foiled Again",
-            "LR": "https://imgsli.com/i/0e82be0c-b2a6-4e05-a406-1f7b35012daa.jpg",
-            "SR": "https://imgsli.com/i/3628c78b-7345-4bbf-a566-a887e4c86618.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/6a/6a8419c6bae2de147439a001a985f085a0d8668cf6f0054022f6a3f6af59426c.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/1d/1d29c1f8a69a45e596ec1576067aeccf294836e3819abefc5834e1c36ea4150c.webp"
         },
         {
             "type": "paired",
@@ -65,8 +65,8 @@
         {
             "type": "paired",
             "caption": "The Tigress",
-            "LR": "https://imgsli.com/i/37b6789c-01c7-499d-b4c6-8126c30c7ccc.jpg",
-            "SR": "https://imgsli.com/i/1068b14d-060f-448a-82d5-c9d4d5398b5c.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/32/32b83c7d23ff9607f0c50c334f894df275fad837f852331cc88ccd280efe0569.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/f8/f81f0af483d3d7b56732c16c86cb8377531457574af4d87b7b29650412086432.webp"
         }
     ]
 }

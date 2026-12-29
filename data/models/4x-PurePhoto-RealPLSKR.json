@@ -36,14 +36,14 @@
         {
             "type": "paired",
             "caption": "Cat",
-            "LR": "https://imgsli.com/i/b1c777f5-5e38-4674-9af6-1925ddbddbee.jpg",
-            "SR": "https://imgsli.com/i/3fe8e25b-20d3-4e6a-932c-45cb5342ff60.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/db/db9ebe5218e3c0e7117881dda667585c91a3dbd617d9fe686138069a7ba8a16f.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/44/44e7cb789aa926a2eab0cd8e7413b24e78251055e6d9472c9770bdd3080ae594.webp"
         },
         {
             "type": "paired",
             "caption": "Cow",
-            "LR": "https://imgsli.com/i/b05e0fdc-7861-48dc-bf0e-a8af14023ac2.jpg",
-            "SR": "https://imgsli.com/i/056afafe-ffe5-4b2e-b22f-84ba94ce0a41.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/fd/fd8b93da2eb5630c716c8328febbf61253796448ecab7b5792c6e906093eac66.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/86/86bbe857f077608597aabb7dc7cf02a73ce5731e41113458ed6277d2e319ff39.webp"
         }
     ]
 }

@@ -38,8 +38,8 @@
         {
             "type": "paired",
             "caption": "Test case: Medium noise and grain",
-            "LR": "https://imgsli.com/i/f9c99bbc-6d87-48fb-9cdf-454115514860.jpg",
-            "SR": "https://imgsli.com/i/db120500-57d5-4421-a909-c2d31c009ad1.jpg"
+            "LR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/01/013396f6cfa435bf21e553bdf0cca7d35618fb7c9543b6a4a6889c61f37c9e84.webp",
+            "SR": "https://raw.githubusercontent.com/OpenModelDB/image-rehost/main/images/cc/ccc8a84f2185fb118f703be69eca807075b3aff7eabf35f9f0bc5f41f989e73e.webp"
         }
     ]
 }
