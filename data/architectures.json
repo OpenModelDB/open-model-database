@@ -259,5 +259,13 @@
         "compatiblePlatforms": [
             "onnx"
         ]
+    },
+    "wsr": {
+        "name": "WSR",
+        "input": "image",
+        "compatiblePlatforms": [
+            "pytorch",
+            "onnx"
+        ]
     }
 }
