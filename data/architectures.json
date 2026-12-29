@@ -253,6 +253,14 @@
             "onnx"
         ]
     },
+    "wavesmfa-dyvsr": {
+        "name": "WaveSMFA-DyVSR",
+        "input": "video",
+        "compatiblePlatforms": [
+            "onnx",
+            "pytorch"
+        ]
+    },
     "websr-unet": {
         "name": "WebSR UNet",
         "input": "image",

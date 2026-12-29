@@ -1,0 +1,31 @@
+{
+    "name": "WaveSMFA-DyVSR v1",
+    "author": "meylim",
+    "license": "BSD-3-Clause",
+    "tags": [
+        "anime",
+        "restoration"
+    ],
+    "description": "Fixed 4x FP32 ONNX export from the same recurrent checkpoint as the 2x version. Designed for SDR animation. Requires a state-aware runner with three inputs (RGB, hidden state and first-frame flag) and two outputs. Generic single-input ONNX loaders are incompatible. See the [usage example](https://huggingface.co/Sajidla/WaveSMFA-DyVSR) and [technical report](https://github.com/meylim/WaveSMFA-DyVSR/blob/main/docs/REPORT.md). The training corpus is private and its provenance is incompletely documented.",
+    "date": "2026-12-19",
+    "architecture": "wavesmfa-dyvsr",
+    "size": [
+        "96nf",
+        "12nb"
+    ],
+    "scale": 4,
+    "inputChannels": 3,
+    "outputChannels": 3,
+    "resources": [
+        {
+            "platform": "onnx",
+            "type": "onnx",
+            "size": 3738920,
+            "sha256": "c63ebf4630e993fd6ed2ec30ed29ddf0b5129280d620f4b2ad4842df76abea08",
+            "urls": [
+                "https://huggingface.co/Sajidla/WaveSMFA-DyVSR/resolve/1906bd7ed71c660e682a405ffce401776f13a313/wave4.onnx"
+            ]
+        }
+    ],
+    "images": []
+}
