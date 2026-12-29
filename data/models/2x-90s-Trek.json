@@ -1,0 +1,82 @@
+{
+    "name": "90s Trek 2x",
+    "author": "pokepress",
+    "license": "MIT",
+    "tags": [
+        "general-upscaler",
+        "photo",
+        "restoration",
+        "video-frame"
+    ],
+    "description": "Designed for use on standard-definition Trek content, specifically Deep Space Nine and Voyager.\n\nNotes:\n* DS9 and Voyager used mixed frame rates. Some footage is 24 fps, others is higher. QTGMC is recommended.\n* Ground truth source material was mostly gathered from the HD remaster of Star Trek: The Next Generation, but also includes footage from The Undiscovered Country, First Contact, Insurrection, Enterprise, and the \"What We Left Behind\" documentary.\n* Voyager was particularly difficult to find high-resolution data for, and its only representation in the training data is via some footage in the episode \"Flashback\".\n* Composite \"rainbow\" and \"dot crawl\" artifacts are not generally fixed by the model, as it's difficult to get a model to do that unless specifically designed for it.\n* Live-action footage generally is treated better than model shots or CGI, partially due to availablity of training data.\n\nVersion History:\n* 1.0.0 (12/28/2026): Original Release",
+    "date": "2026-12-29",
+    "architecture": "realplksr",
+    "size": null,
+    "scale": 2,
+    "inputChannels": 3,
+    "outputChannels": 3,
+    "resources": [
+        {
+            "platform": "pytorch",
+            "type": "pth",
+            "size": 9443729,
+            "sha256": "2ae45b4fedd70a73e2740abcf69cf5d1ec3195bbd1dc865c1b088904981daadf",
+            "urls": [
+                "https://www.mediafire.com/file/llzs0kj8pn98o9f/90s_trek_1_0_0.pth/file"
+            ]
+        },
+        {
+            "platform": "onnx",
+            "type": "onnx",
+            "size": 9503812,
+            "sha256": "dd99d037070767f1f5a1e32c5bb809b61f9e3d7a28fdd8473fb8577322c2b9fa",
+            "urls": [
+                "https://www.mediafire.com/file/93jzc87pibb4qf9/90s_trek_1_0_0.onnx/file"
+            ]
+        }
+    ],
+    "trainingIterations": 122501,
+    "trainingBatchSize": 20,
+    "trainingHRSize": 80,
+    "trainingOTF": false,
+    "dataset": "Footage from various Star Trek shows and movies.",
+    "datasetSize": 131,
+    "images": [
+        {
+            "type": "paired",
+            "caption": "The Chute (Voyager S3E3)",
+            "LR": "https://imgdiff.net/api/image.php?id=b3989e262acb14281fb0d4ee0449ae95&image=7525",
+            "SR": "https://imgdiff.net/api/image.php?id=b3989e262acb14281fb0d4ee0449ae95&image=7526"
+        },
+        {
+            "type": "paired",
+            "caption": "Emissary (DS9 S1E1)",
+            "LR": "https://imgdiff.net/api/image.php?id=d6c7ee065367f493a463b59182c8d3bf&image=7527",
+            "SR": "https://imgdiff.net/api/image.php?id=d6c7ee065367f493a463b59182c8d3bf&image=7528"
+        },
+        {
+            "type": "paired",
+            "caption": "Opening Titles (DS9 S1)",
+            "LR": "https://imgdiff.net/api/image.php?id=a196f331bc081dcd1e84ce849e5b33ea&image=7529",
+            "SR": "https://imgdiff.net/api/image.php?id=a196f331bc081dcd1e84ce849e5b33ea&image=7530"
+        },
+        {
+            "type": "paired",
+            "caption": "Opening Titles (Voyager S3)",
+            "LR": "https://imgdiff.net/api/image.php?id=f52fdddaefe3b22641b0f6d920d1540e&image=7531",
+            "SR": "https://imgdiff.net/api/image.php?id=f52fdddaefe3b22641b0f6d920d1540e&image=7532"
+        },
+        {
+            "type": "paired",
+            "caption": "In the Pale Moonlight (DS9 S6E19)",
+            "LR": "https://imgdiff.net/api/image.php?id=dc5bca59e75d4117dc68c6c594466082&image=7533",
+            "SR": "https://imgdiff.net/api/image.php?id=dc5bca59e75d4117dc68c6c594466082&image=7534"
+        },
+        {
+            "type": "paired",
+            "caption": "Scorpion, Part 1 (Voyager S3 E26)",
+            "LR": "https://imgdiff.net/api/image.php?id=0e7d1a6579603a144ea7efd14aee89da&image=7535",
+            "SR": "https://imgdiff.net/api/image.php?id=0e7d1a6579603a144ea7efd14aee89da&image=7536"
+        }
+    ]
+}

@@ -260,5 +260,12 @@
             "onnx",
             "pytorch"
         ]
+    },
+    "websr-unet": {
+        "name": "WebSR UNet",
+        "input": "image",
+        "compatiblePlatforms": [
+            "onnx"
+        ]
     }
 }
