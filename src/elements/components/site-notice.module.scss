@@ -1,4 +1,4 @@
-// Same measure and gutter as `.main` in page.module.scss, so the notice text
+// Same measure and gutter as `.main` in page.module.scss, so wrapped text
 // lines up with the page content beneath it rather than running edge to edge.
 // Longhand padding, not the shorthand: this module is injected after Tailwind's
 // utilities, so the shorthand would silently zero the vertical padding the

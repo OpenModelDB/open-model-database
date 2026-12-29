@@ -20,7 +20,7 @@ export function SiteNotice() {
             <div
                 className={joinClasses(
                     style.inner,
-                    'flex items-start gap-2.5 py-2.5 text-sm leading-snug text-warning-ink'
+                    'flex items-start justify-center gap-2.5 py-2.5 text-sm leading-snug text-warning-ink'
                 )}
             >
                 <MdWarningAmber
