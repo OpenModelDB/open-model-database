@@ -1,4 +1,11 @@
 {
+    "anires": {
+        "name": "AniRes",
+        "input": "image",
+        "compatiblePlatforms": [
+            "pytorch"
+        ]
+    },
     "atd": {
         "name": "ATD",
         "input": "image",

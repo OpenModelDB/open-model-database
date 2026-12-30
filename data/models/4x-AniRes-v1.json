@@ -1,0 +1,51 @@
+{
+    "name": "AniRes v1",
+    "author": "mr-kartoshki",
+    "license": "MIT",
+    "tags": [
+        "anime",
+        "compression-removal",
+        "restoration"
+    ],
+    "description": "Compact 4x anime super-resolution and restoration model (540p to 2160p) designed for real-time 4K video upscaling on NVIDIA RTX GPUs. Folded FP32 safetensors weights exported from EMA checkpoint step 188,000.\n\n**Benchmarks (65 full-frame 3-frame frozen anime sequences)**\n\n- Full-frame RGB PSNR: **31.96 dB** (+3.76 dB vs RealESRGAN-plus-anime-x4 at 28.20 dB)\n- Full-frame Y-SSIM: **0.8930** (vs 0.8516)\n- Static Temporal MAE: **0.00487** (vs 0.00532)\n- Textured validation patches (726 patches): **29.57 dB**\n\n**Throughput (RTX 3060 Ti, SM86, native `.asr` FP16 engine)**\n\n- Neural inference (960x540 to 3840x2160, 120f median): **5.07 ms (197.33 FPS)**\n- End-to-end (`hevc_nvenc p4 bf=3 cq=23`): **~91.4 FPS** (`p3 bf=0`: `~157.9 FPS`)\n\n**Notes**\n\n- Visual comparison pairs are derived from *Sol Levante* (Netflix & Production I.G, CC-BY-4.0), downscaled from 4K and encoded with H.264 CRF 22 (BT.709).\n- Source code and C++20/CUDA engine: [github.com/MR-kartoshki/AniRes](https://github.com/MR-kartoshki/AniRes).\n- Weights and checksums: [huggingface.co/MR-kartoshki/AniRes-v1](https://huggingface.co/MR-kartoshki/AniRes-v1).\n- No copyrighted training data is redistributed. See [docs/TRAINING_DATA.md](https://github.com/MR-kartoshki/AniRes/blob/main/docs/TRAINING_DATA.md) for corpus curation and split-isolation details.",
+    "date": "2026-12-30",
+    "architecture": "anires",
+    "size": [
+        "32nf",
+        "5nb"
+    ],
+    "scale": 4,
+    "inputChannels": 3,
+    "outputChannels": 3,
+    "resources": [
+        {
+            "platform": "pytorch",
+            "type": "safetensors",
+            "size": 641064,
+            "sha256": "5d3e8df1d48cd7604871c4b5e18fbf5442f3bd7b852b84de85f95ad0f00049c8",
+            "urls": [
+                "https://huggingface.co/MR-kartoshki/AniRes-v1/resolve/main/anires-v1-4x.safetensors"
+            ]
+        }
+    ],
+    "trainingIterations": 188000,
+    "trainingBatchSize": 32,
+    "trainingHRSize": 384,
+    "trainingOTF": true,
+    "dataset": "12,250 curated anime frames (2,000 temporal sequences, title-isolated) + 72,412 curated 2D illustrations (33,970 artists, artist-disjoint)",
+    "datasetSize": 84662,
+    "images": [
+        {
+            "type": "paired",
+            "caption": "Sol Levante (CC-BY-4.0) frame 00895, H.264 CRF 22",
+            "LR": "https://huggingface.co/MR-kartoshki/AniRes-v1/resolve/main/assets/omdb/4x-sol0895-lr.png",
+            "SR": "https://huggingface.co/MR-kartoshki/AniRes-v1/resolve/main/assets/omdb/4x-sol0895-sr.png"
+        },
+        {
+            "type": "paired",
+            "caption": "Sol Levante (CC-BY-4.0) frame 01377, H.264 CRF 22",
+            "LR": "https://huggingface.co/MR-kartoshki/AniRes-v1/resolve/main/assets/omdb/4x-sol1377-lr.png",
+            "SR": "https://huggingface.co/MR-kartoshki/AniRes-v1/resolve/main/assets/omdb/4x-sol1377-sr.png"
+        }
+    ]
+}
