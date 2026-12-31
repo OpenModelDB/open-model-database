@@ -1,0 +1,38 @@
+{
+    "name": "AniRes v2",
+    "author": "mr-kartoshki",
+    "license": "MIT",
+    "tags": [
+        "anime",
+        "compression-removal",
+        "restoration"
+    ],
+    "description": "2x anime super-resolution and restoration model (1080p to 2160p) using a scale-specific p=2 polyphase inverted-expansion (WSR-Exp64/128-B4-NoGate, 625k folded params) architecture with real-paired training, confidence-weighted temporal consistency, and sparse DISTS+LPIPS Stage 2 fine-tuning.\n\n**Sustained Real-Anime E2E 4K (RTX 3060 Ti, SM86, `hevc_nvenc p4 bf=3 cq=23`, `--no-cache`)**\n\n- Clip A (125s / 3,750f): **69.03 FPS** steady (68.71 FPS wall, 0.25s init/flush)\n- Clip B (120s / 3,600f): **67.55 FPS** steady (67.21 FPS wall, 0.27s init/flush)\n\n**Quality (2x vs AniRes v1 & AnimeJaNai V3.1)**\n\n- Controlled CRF 22: **35.080 dB** PSNR / **0.2731** LPIPS-VGG / **0.1523** DISTS\n- Controlled CRF 28: **32.282 dB** PSNR / **0.3145** LPIPS-VGG / **0.1991** DISTS\n- CelAnime V1 val (200 pairs): **32.313 dB** PSNR / **0.1662** LPIPS-VGG / **0.1054** DISTS\n- Berserk held-out (100 pairs): **31.811 dB** PSNR / **0.3298** LPIPS-VGG / **0.1746** DISTS\n\n- Source & C++20/CUDA engine: [github.com/MR-kartoshki/AniRes](https://github.com/MR-kartoshki/AniRes)\n- Weights & checksums: [huggingface.co/MR-kartoshki/AniRes-v2](https://huggingface.co/MR-kartoshki/AniRes-v2)",
+    "date": "2026-12-31",
+    "architecture": "anires-v2",
+    "size": [
+        "64nf",
+        "128ne",
+        "4nb"
+    ],
+    "scale": 2,
+    "inputChannels": 3,
+    "outputChannels": 3,
+    "resources": [
+        {
+            "platform": "pytorch",
+            "type": "safetensors",
+            "size": 2503040,
+            "sha256": "1ebc0a41c41524dee2b0181650871862379e012112c91a88b27ceb511d8c48fb",
+            "urls": [
+                "https://huggingface.co/MR-kartoshki/AniRes-v2/resolve/main/anires-v2-2x.safetensors"
+            ]
+        }
+    ],
+    "trainingIterations": 150000,
+    "trainingBatchSize": 32,
+    "trainingHRSize": 256,
+    "trainingOTF": true,
+    "dataset": "73,376 curated anime frames and 2D illustrations (disjoint splits) + real-paired mixes (CelAnime V1, Berserk, SLdataset, AMNdataset)",
+    "images": []
+}
