@@ -282,5 +282,12 @@
             "pytorch",
             "onnx"
         ]
+    },
+    "anires-v2": {
+        "name": "AniRes v2",
+        "input": "image",
+        "compatiblePlatforms": [
+            "pytorch"
+        ]
     }
 }

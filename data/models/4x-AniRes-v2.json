@@ -1,0 +1,38 @@
+{
+    "name": "AniRes v2",
+    "author": "mr-kartoshki",
+    "license": "MIT",
+    "tags": [
+        "anime",
+        "compression-removal",
+        "restoration"
+    ],
+    "description": "4x anime super-resolution and restoration model (540p to 2160p) using a scale-specific p=2 polyphase inverted-expansion (WSR-Exp128/256-B4, 2.66M folded params) architecture with real-paired 4x film scan training, confidence-weighted temporal consistency, and sparse DISTS+LPIPS Stage 2 fine-tuning.\n\n**Sustained Real-Anime E2E 4K (RTX 3060 Ti, SM86, `hevc_nvenc p4 bf=3 cq=23`, `--no-cache`)**\n\n- Clip A (125s / 3,750f): **63.76 FPS** steady (63.47 FPS wall, 0.26s init/flush)\n- Clip B (120s / 3,600f): **63.30 FPS** steady (63.01 FPS wall, 0.26s init/flush)\n\n**Quality (4x vs AniRes v1)**\n\n- Controlled CRF 22: **31.798 dB** PSNR / **0.3371** LPIPS-VGG / **0.2189** DISTS (+0.147 dB, -0.0226 LPIPS-VGG vs v1)\n- Controlled CRF 28: **28.841 dB** PSNR / **0.3739** LPIPS-VGG / **0.2541** DISTS (+0.204 dB vs v1)\n- Genuine 4xDBZ_Scans val (40 pairs): **30.788 dB** PSNR / **0.3005** LPIPS-VGG / **0.1482** DISTS (+3.30 dB vs v1)\n\n- Source & C++20/CUDA engine: [github.com/MR-kartoshki/AniRes](https://github.com/MR-kartoshki/AniRes)\n- Weights & checksums: [huggingface.co/MR-kartoshki/AniRes-v2](https://huggingface.co/MR-kartoshki/AniRes-v2)",
+    "date": "2026-12-31",
+    "architecture": "anires-v2",
+    "size": [
+        "128nf",
+        "256ne",
+        "4nb"
+    ],
+    "scale": 4,
+    "inputChannels": 3,
+    "outputChannels": 3,
+    "resources": [
+        {
+            "platform": "pytorch",
+            "type": "safetensors",
+            "size": 10651544,
+            "sha256": "a032436bf51a7f0c6218ae48912e17758b029cc75ab71fae69b01b06eda56156",
+            "urls": [
+                "https://huggingface.co/MR-kartoshki/AniRes-v2/resolve/main/anires-v2-4x.safetensors"
+            ]
+        }
+    ],
+    "trainingIterations": 125000,
+    "trainingBatchSize": 32,
+    "trainingHRSize": 512,
+    "trainingOTF": true,
+    "dataset": "70,808 curated anime frames and 2D illustrations (disjoint splits) + 4xDBZ_Scans (800 train pairs)",
+    "images": []
+}
